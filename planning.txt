@@ -1,0 +1,8 @@
+User can see available hotels.
+User can book a hotel.
+User can get a reservation ticket.
+
+Classes:
+- User
+- Hotels
+- ReservationTicket
